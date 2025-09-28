@@ -1,0 +1,5 @@
+{
+  "name": "Budget vs. Actual Reporting App",
+  "description": "A comprehensive financial reporting application to analyze General Ledger data against budgets and prior years. Features include customizable income statement templates, budget management with subitems, and deep drill-down capabilities.",
+  "requestFramePermissions": []
+}
